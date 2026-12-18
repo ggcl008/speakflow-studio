@@ -1,0 +1,4 @@
+streamlit
+edge-tts
+google-genai
+psycopg2-binary

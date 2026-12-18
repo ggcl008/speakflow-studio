@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+tts_cache/
+*.db
+*.sqlite
+*.mp3
+*.wav
+.env
+.streamlit/secrets.toml
