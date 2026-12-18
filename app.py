@@ -400,7 +400,7 @@ with st.sidebar:
 
     gemini_key = st.text_input(
         "Gemini API Key",
-        value=os.environ.get("GEMINI_API_KEY", "")
+        value=os.environ.get("GEMINI_API_KEY", ""),
         type="password",
     )
 
